@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy policy | Slick Dash</title>
+<meta name="description" content="How Slick Dash handles your data: stored on your device by default, with optional account sync, and a full list of the network requests it makes.">
+<meta http-equiv="Content-Security-Policy" content="script-src 'self';">
+<meta name="theme-color" content="#07080c">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg"></div>
+
+<header class="nav">
+  <div class="wrap">
+    <a href="index.html" class="brand">
+      <span class="logo"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></span>
+      Slick Dash
+    </a>
+    <nav class="links">
+      <a href="index.html#features">Features</a>
+      <a href="index.html#faq">FAQ</a>
+      <a href="privacy.html" aria-current="page">Privacy policy</a>
+      <a href="https://chromewebstore.google.com/detail/slick-dash/bffgnckkngmebclpdjniofhenlnommkk" class="pill">Install</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+<article class="doc">
+  <h1>Privacy policy</h1>
+  <p class="meta">Last updated: December 17, 2026 &middot; Applies to the Slick Dash browser extension (Chrome and Firefox) and this website.</p>
+
+  <div class="summary">
+    <h2>The short version</h2>
+    <ul>
+      <li>By default, everything you create stays in your browser on your device.</li>
+      <li>An account is optional. If you sign in, your data is copied to your account so it can sync between your devices.</li>
+      <li>There are no ads, no analytics and no trackers in the extension, and we never sell your data.</li>
+      <li>Some features contact outside services (weather, icons, photos). This page lists each one.</li>
+    </ul>
+  </div>
+
+  <nav class="toc" aria-label="Sections">
+    <a href="#local">On your device</a>
+    <a href="#account">Account and sync</a>
+    <a href="#network">Network requests</a>
+    <a href="#permissions">Permissions</a>
+    <a href="#choices">Your choices</a>
+    <a href="#children">Children</a>
+    <a href="#website">This website</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <h2 id="local">1. What stays on your device</h2>
+  <p>Slick Dash stores its data in your browser's extension storage. This includes your settings, quick links, tasks, notes, habits, journal entries, daily plan, snippets, focus statistics and timers. We do not receive this data and cannot see it unless you turn on sync (section 2).</p>
+  <ul>
+    <li><strong>Productive mode (site blocker):</strong> checks the address a tab is going to so it can redirect blocked sites. It does not read page content, and the block list never leaves your device.</li>
+    <li><strong>Frequently visited (optional):</strong> if you turn it on, the browser's history permission is requested and used locally to rank your most visited sites. It is never uploaded.</li>
+    <li><strong>Bookmarks bar (optional):</strong> if you turn it on, the bookmarks permission is requested and your bookmarks are read locally to display them.</li>
+    <li><strong>Background cache:</strong> background photos you have seen are kept in a cache on your device so they load faster.</li>
+  </ul>
+
+  <h2 id="account">2. Optional account and sync</h2>
+  <p>You can use Slick Dash without an account. If you choose to create one (during setup or later in Settings &rarr; Sync), your data is copied to a cloud database so it can be backed up and kept in sync across your devices.</p>
+  <h3>What we collect when you sign in</h3>
+  <ul>
+    <li>Your email address and a sign-in credential, handled by Google Firebase Authentication. If you use email and password, the password is processed and stored by Firebase, not by us in readable form. If you choose Google sign-in, Google shares your email address with the extension; we do not receive your Google password.</li>
+    <li>Your synced data: settings, tasks, notes, habits, daily intention, journal, plan, snippets, top three priorities and focus log. Timers and any background image you upload from your device are not synced.</li>
+  </ul>
+  <h3>Where it is stored</h3>
+  <p>Synced data is stored in Google Firestore (part of Google Firebase) under your account's ID. Security rules allow only the signed-in owner of an account to read or write that account's data. Google acts as our service provider for this storage and is subject to its own <a href="https://policies.google.com/privacy" rel="noopener">privacy policy</a>.</p>
+  <h3>How we use it</h3>
+  <p>Only to provide sync and backup to you. We do not use it for advertising, we do not sell or share it with third parties for their own purposes, and we do not read it except where needed to keep the service running or to respond to a request from you.</p>
+  <h3>Deleting it</h3>
+  <ul>
+    <li>Settings &rarr; Sync &rarr; <strong>Delete cloud data</strong> removes the synced copy from the cloud. Data on your devices is kept.</li>
+    <li>Signing out stops syncing on that device and keeps its local data.</li>
+    <li>To have your sign-in account removed as well, email us at the address in section 9 from the email address you signed up with.</li>
+  </ul>
+
+  <h2 id="network">3. Network requests the extension makes</h2>
+  <p>Slick Dash contacts the services below only when the related feature is in use. Where a feature is optional, you can turn it off in Settings.</p>
+  <div class="tw"><table>
+    <thead><tr><th>Service</th><th>Why</th><th>What is sent</th></tr></thead>
+    <tbody>
+      <tr><td>Open-Meteo (api.open-meteo.com, geocoding-api.open-meteo.com)</td><td>Weather and city lookup</td><td>The coordinates of the city you chose, or the city name you type</td></tr>
+      <tr><td>Google favicon service (www.google.com/s2/favicons)</td><td>Icons for quick links</td><td>The domain of each link. Can be turned off in Settings &rarr; Quick links &rarr; Show site icons</td></tr>
+      <tr><td>Unsplash (images.unsplash.com)</td><td>Photo backgrounds and their thumbnails</td><td>A normal image request (your IP address and the requested picture size). Switch to a gradient, colour or your own image to avoid it</td></tr>
+      <tr><td>Lorem Picsum (picsum.photos)</td><td>The "100 more wallpapers" pack</td><td>A normal image request, only if you use that pack</td></tr>
+      <tr><td>Google Firebase (Authentication and Firestore)</td><td>Sign-in and sync</td><td>Your credentials and synced data, only if you sign in</td></tr>
+      <tr><td>Google sign-in (accounts.google.com)</td><td>"Continue with Google"</td><td>The standard Google sign-in flow, only if you choose it</td></tr>
+      <tr><td>Your search engine</td><td>Searches from the search bar</td><td>Your query goes to the search engine you set in your browser, under that engine's own privacy policy</td></tr>
+    </tbody>
+  </table></div>
+  <p>Like any web request, these services can see your IP address and the type of browser you use. We do not control their logs.</p>
+
+  <h2 id="permissions">4. Browser permissions</h2>
+  <ul>
+    <li><code>storage</code>: saves your data on your device.</li>
+    <li><code>search</code>: runs searches with your default search engine.</li>
+    <li><code>alarms</code>: ends a productive mode timer or applies its schedule when no tab is open.</li>
+    <li><code>declarativeNetRequestWithHostAccess</code>: lets productive mode redirect blocked pages to the block screen.</li>
+    <li><code>identity</code>: opens the Google sign-in window if you choose Google sign-in.</li>
+    <li>Optional, asked only when you use the feature: <code>history</code> (Frequently visited), <code>bookmarks</code> (bookmarks bar) and access to all sites (productive mode).</li>
+  </ul>
+
+  <h2 id="choices">5. Your choices and rights</h2>
+  <ul>
+    <li><strong>Skip the account.</strong> Choose "Don't use an account" in setup.</li>
+    <li><strong>Export and restore.</strong> Settings &rarr; Backup lets you save your data to a file and restore it.</li>
+    <li><strong>Delete.</strong> Use Delete cloud data (section 2), reset in Settings, or uninstall the extension to remove local data.</li>
+    <li><strong>Ask us.</strong> You can ask to access, correct or delete data we hold about your account. Depending on where you live, you may have further rights under local law. Email us and we will respond.</li>
+  </ul>
+
+  <h2 id="children">6. Children</h2>
+  <p>Slick Dash is not directed to children under 13, and we do not knowingly collect personal information from them. If you believe a child has created an account, contact us and we will delete it.</p>
+
+  <h2 id="website">7. This website</h2>
+  <p>This website does not use cookies, analytics, advertising or third-party fonts or scripts. Our hosting provider may keep standard server logs (such as IP address and pages requested) for security and operation. Links to the Chrome Web Store and Firefox Add-ons go to those services, which have their own policies.</p>
+
+  <h2 id="changes">8. Changes to this policy</h2>
+  <p>If we change how we handle data, we will update this page and the "Last updated" date. If a change is significant, we will say so in the extension.</p>
+
+  <h2 id="contact">9. Contact</h2>
+  <p>Questions or requests: <a href="mailto:sriyan@slickdash.org">sriyan@slickdash.org</a></p>
+</article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fin">
+      <div>&copy; 2026 Slick Dash. All rights reserved.</div>
+      <div class="flinks">
+        <a href="index.html">Home</a>
+        <a href="https://chromewebstore.google.com/detail/slick-dash/bffgnckkngmebclpdjniofhenlnommkk">Chrome Web Store</a>
+        <a href="https://addons.mozilla.org/en-US/firefox/addon/slick-dash/">Firefox Add-ons</a>
+        <a href="privacy.html">Privacy policy</a>
+      </div>
+    </div>
+    <div class="contact">contact: <a href="mailto:sriyan@slickdash.org">sriyan@slickdash.org</a></div>
+  </div>
+</footer>
+</body>
+</html>
